@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Avulsion fracture', 'Comminuted fracture', 'Fracture dislocation', 'Greenstick fracture', 'Hairline fracture', 'Longitudinal fracture', 'Oblique fracture', 'Pathological fracture', 'Segmental fracture', 'impacted fracture', 'spiralFracture']
+
+roboflow:
+  workspace: student-g9vn4
+  project: my-first-project-ai1yc
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/student-g9vn4/my-first-project-ai1yc/dataset/2
